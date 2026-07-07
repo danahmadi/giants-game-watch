@@ -3,6 +3,11 @@
   "version": "1.0.0",
   "license": "MIT",
   "description": "Office TV display: is there a SF Giants home game today or the next business day?",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danahmadi/giants-game-watch.git"
+  },
+  "homepage": "https://github.com/danahmadi/giants-game-watch#readme",
   "scripts": {
     "dev": "vercel dev",
     "deploy": "vercel --prod"
