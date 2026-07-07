@@ -1,0 +1,13 @@
+{
+  "name": "giants-game-watch",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Office TV display: is there a SF Giants home game today or the next business day?",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
